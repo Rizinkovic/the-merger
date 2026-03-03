@@ -1,0 +1,1 @@
+pip install pypdf pillow python-docx img2pdf
